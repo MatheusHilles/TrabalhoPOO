@@ -1,0 +1,6 @@
+model\Categoria.class
+model\MovimentoEstoque.class
+model\App.class
+view\Tela.class
+model\Estoque.class
+model\Produto.class
